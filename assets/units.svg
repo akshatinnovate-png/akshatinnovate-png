@@ -32,30 +32,35 @@
     <animate attributeName="x" values="28;404;28" dur="11s" repeatCount="indefinite"/>
     <animate attributeName="opacity" values="0.1;0.85;0.1" dur="11s" repeatCount="indefinite"/>
   </rect>
-  <text x="28" y="72" font-size="10.5" fill="#6B6B6B">one square = one thing · 10 shipped, 9 recognised</text>
+  <text x="28" y="72" font-size="10.5" fill="#6B6B6B">one square = one thing · 10 shipped, 14 recognised</text>
   <text x="28" y="116" font-size="12.5" fill="#FFFFFF">2024</text>
-  <rect class="pop" style="animation-delay:0.30s" x="84" y="104" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.50s" x="300" y="104" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:0.30s" x="84" y="104" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.50s" x="300" y="104" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
   <text x="28" y="170" font-size="12.5" fill="#FFFFFF">2025</text>
-  <rect class="pop" style="animation-delay:0.50s" x="84" y="158" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.57s" x="105" y="158" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.64s" x="126" y="158" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.71s" x="147" y="158" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.70s" x="300" y="158" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-  <rect class="pop" style="animation-delay:0.77s" x="321" y="158" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-  <rect class="pop" style="animation-delay:0.84s" x="342" y="158" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-  <rect class="pop" style="animation-delay:0.91s" x="363" y="158" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:0.50s" x="84" y="158" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.57s" x="99" y="158" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.64s" x="114" y="158" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.71s" x="129" y="158" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.70s" x="300" y="158" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:0.77s" x="315" y="158" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:0.84s" x="330" y="158" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
   <text x="28" y="224" font-size="12.5" fill="#FFFFFF">2026</text>
-  <rect class="pop" style="animation-delay:0.70s" x="84" y="212" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.77s" x="105" y="212" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.84s" x="126" y="212" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.91s" x="147" y="212" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.98s" x="168" y="212" width="15" height="15" fill="#FFFFFF"/>
-  <rect class="pop" style="animation-delay:0.90s" x="300" y="212" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-  <rect class="pop" style="animation-delay:0.97s" x="321" y="212" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-  <rect class="pop" style="animation-delay:1.04s" x="342" y="212" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-  <rect class="pop" style="animation-delay:1.11s" x="363" y="212" width="15" height="15" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
-  <line x1="286" y1="92" x2="286" y2="237" stroke="#3C3C3C" stroke-width="1"/>
+  <rect class="pop" style="animation-delay:0.70s" x="84" y="212" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.77s" x="99" y="212" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.84s" x="114" y="212" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.91s" x="129" y="212" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.98s" x="144" y="212" width="11" height="11" fill="#FFFFFF"/>
+  <rect class="pop" style="animation-delay:0.90s" x="300" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:0.97s" x="315" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.04s" x="330" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.11s" x="345" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.18s" x="360" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.25s" x="375" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.32s" x="390" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.39s" x="405" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.46s" x="420" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <rect class="pop" style="animation-delay:1.53s" x="435" y="212" width="11" height="11" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <line x1="286" y1="92" x2="286" y2="233" stroke="#3C3C3C" stroke-width="1"/>
   <text x="84" y="88" font-size="9.5" fill="#6B6B6B" letter-spacing="1.2">SHIPPED</text>
   <text x="300" y="88" font-size="9.5" fill="#6B6B6B" letter-spacing="1.2">RECOGNISED</text>
   <g>

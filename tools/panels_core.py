@@ -192,14 +192,19 @@ def experience(_root):
 def awards(_root):
     uid = "a"
     rows = [
-        ("Top 40", "Samsung Solve for Tomorrow India", "2026", "Kinexa"),
-        ("INSPIRE MANAK", "DST &amp; NIF India", "2026", "TS-GLDC"),
-        ("Incubated", "CIIC, NIT Jamshedpur", "2026", "GridSphere"),
+        ("Global 1st", "Coding, Intl Design Championship", "2026", "Mercury"),
         ("Emergent Ventures", "Mercatus Center, GMU · US$9,500", "2026", "TS-GLDC"),
-        ("First Position", "Amazon AWS", "2025–26", "Fraud Detection"),
-        ("Top 5", "Industry Academia Conclave, NIT JSR", "2025", "GridSphere"),
-        ("Runner-up", "SparkX, IIT Bombay Techfest", "2025", "Cyberbullying Detection"),
-        ("Runner-up", "Design Championship (ICT 360)", "2025", "Waste Mgmt Software"),
+        ("INSPIRE MANAK", "DST &amp; NIF India", "2026", "TS-GLDC"),
+        ("Top 40", "Samsung Solve for Tomorrow India", "2026", "Kinexa"),
+        ("1st, Open Category", "Amazon AWS Innovate X", "2026", "Fraud Detection"),
+        ("5th Rank", "Rhapsody 4.0, IISc Bengaluru", "2026", "Open field"),
+        ("National Finalist", "Economic Times AI Hackathon", "2026", "Trading platform"),
+        ("Campus Ambassador", "IIT Bombay Techfest · top 300", "2026", "Techfest"),
+        ("Incubated", "CIIC, NIT Jamshedpur · ₹5 lakh", "2026", "GridSphere"),
+        ("B rating · 89/100", "M8ven Trust Index", "2026", "Trust scoring"),
+        ("Natl Runner-up", "Design Championship (ICT 360)", "2025", "Waste Mgmt Software"),
+        ("Top 5 · Honorary", "Industry Academia Conclave, NIT JSR", "2025", "GridSphere"),
+        ("Natl Runner-up", "SparkX, IIT Bombay Techfest", "2025", "Cyberbullying Detection"),
         ("Runner-up", "Blixathon, IIT Bombay Techfest", "2024", "Blix Bot"),
     ]
     h = 132 + len(rows) * 31 + 26
@@ -216,7 +221,7 @@ def awards(_root):
     banner = f"""  <g class="rise" style="animation-delay:.2s">
     <text x="28" y="80" font-size="15" font-weight="bold" fill="{INK}"
           filter="url(#{uid}-glow)">Youngest awardee in the history of Samsung Solve for Tomorrow India.</text>
-    <text x="28" y="102" font-size="11" fill="{INK_FAINT}">Nine recognitions in three years — school robotics to a national innovation grant.</text>
+    <text x="28" y="102" font-size="11" fill="{INK_FAINT}">Fourteen recognitions in three years — school robotics to a national innovation grant.</text>
   </g>
   <line x1="28" y1="117" x2="{W - 28}" y2="117" stroke="{EDGE}" stroke-width="1"/>"""
     body = f"""{defs(uid)}

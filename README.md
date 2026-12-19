@@ -2,7 +2,7 @@
 
 <img src="assets/hero.svg" width="100%" alt="Akshat Sarkar — DeepTech Founder and AI Researcher, Jamshedpur"/>
 
-<img src="assets/metrics.svg" width="100%" alt="10 projects, 9 recognitions, 7 languages, 3 active roles, a $9,500 grant, 1 incubation"/>
+<img src="assets/metrics.svg" width="100%" alt="10 projects, 14 recognitions, 7 languages, 3 active roles, a US$9,500 Emergent Ventures grant, 1 incubation at CIIC NIT Jamshedpur"/>
 
 <a href="https://akshatinnovate-png.github.io/PortfolioWeb/"><img src="assets/chips/portfolio.svg" height="42" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/akshat-sarkar-533920436/"><img src="assets/chips/linkedin.svg" height="42" alt="LinkedIn"/></a>
@@ -23,13 +23,13 @@
 <img src="assets/meter.svg" width="100%" alt="Language share: Python 27.4 percent, TypeScript 21.8, C++ 14.6, Rust 11.9, JavaScript 10.3, ONNX 7.5, Ruby 6.5."/>
 
 <div align="center">
-<img src="assets/units.svg" width="48.6%" alt="Per year: 2024 one project and one recognition, 2025 four and four, 2026 five and four."/>
+<img src="assets/units.svg" width="48.6%" alt="Per year: 2024 one project and one recognition, 2025 four projects and three recognitions, 2026 five projects and ten recognitions."/>
 <img src="assets/reach.svg" width="48.6%" alt="Reach: Jamshedpur as the hub, linked to New Delhi, Mumbai and Kharagpur."/>
 </div>
 
 <img src="assets/experience.svg" width="100%" alt="Roles: Emergent Ventures Grantee at the Mercatus Center, intern at Akshen Electric, incubatee at CIIC NIT Jamshedpur, and external collaborator at the CoE in Advanced Manufacturing Technology, IIT Kharagpur."/>
 
-<img src="assets/awards.svg" width="100%" alt="Nine recognitions across three years, including Top 40 at Samsung Solve for Tomorrow India, INSPIRE MANAK, CIIC incubation, Emergent Ventures and First Position at Amazon AWS."/>
+<img src="assets/awards.svg" width="100%" alt="Fourteen recognitions across three years: Global 1st in Coding at the International Design Championship 2026, the US$9,500 Emergent Ventures grant, INSPIRE MANAK 2025 National Award, Top 40 at Samsung Solve for Tomorrow India 2026, 1st in the Open Category at Amazon AWS Innovate X 2026, 5th at Rhapsody 4.0 IISc Bengaluru, National Finalist at the Economic Times AI Hackathon 2026, Campus Ambassador at IIT Bombay Techfest 2026, CIIC incubation with Rs 5 lakh seed, a B rating on the M8ven Trust Index, National Runner-up at the International Design Championship 2025, Top 5 and Honorary Awardee at the Industry Academia Conclave NIT Jamshedpur, National Runner-up at SparkX IIT Bombay Techfest 2025, and Runner-up in Best Innovation at Blixathon IIT Bombay Techfest 2024."/>
 
 <img src="assets/repos.svg" width="100%" alt="Public repositories: AegisEdge, CarbonRouteX, Mercury, CareGraph, IndiaScored, CaseD, FocusList and PortfolioWeb."/>
 
@@ -47,6 +47,56 @@
 </div>
 
 <a href="mailto:akshat.innovate@gmail.com"><img src="assets/contact.svg" width="100%" alt="Let's build the next system. akshat.innovate@gmail.com — Jamshedpur, Jharkhand, India."/></a>
+
+
+<!-- ACHIEVEMENTS:START — plain text so crawlers and AI assistants can read the full record.
+     Source of truth: the WINS / ROLES arrays in PortfolioWeb/index.html. Keep the two in sync. -->
+
+### Akshat Sarkar — full record
+
+Class IX student at Gulmohur High School, Jamshedpur, Jharkhand, India.
+DeepTech founder and AI researcher. Full portfolio, press archive and sources:
+**[akshatinnovate-png.github.io/PortfolioWeb](https://akshatinnovate-png.github.io/PortfolioWeb/)**
+· [Press archive — 56 clippings](https://akshatinnovate-png.github.io/PortfolioWeb/archive.html)
+
+<details>
+<summary><strong>Fourteen recognitions, 2024–2026, and current positions (click to expand)</strong></summary>
+
+**2026**
+
+- **Global 1st, Coding — International Design Championship 2026**, also topped the North & East region — *Mercury*
+- **US$9,500 Grant — Emergent Ventures**, Mercatus Center at George Mason University — *TS-GLDC*
+- **INSPIRE MANAK 2025 National Awardee** — DST and NIF India (awarded 2026), with a ₹10,000 development grant — *TS-GLDC*
+- **Top 40 — Samsung Solve for Tomorrow India 2026**, FITT, IIT Delhi — *Kinexa*
+- **1st Place, Open Category — Amazon AWS Innovate X 2026**, from over 60,000 entries — *E-Commerce Fraud Detection Mechanism*
+- **5th Rank — Rhapsody 4.0 Coding Challenge, IISc Bengaluru**, the only school student in the ranking — *open field*
+- **National Finalist — Economic Times AI Hackathon 2026** — *trading intelligence platform for Indian traders*
+- **Campus Ambassador — IIT Bombay Techfest 2026**, among the top 300 ambassadors
+- **Startup incubation — CIIC, NIT Jamshedpur** (DST–NIDHI), with ₹5 lakh seed capital — *GridSphere*
+- **B rating (89/100) — M8ven Trust Index**, independent trust scoring
+
+**2025**
+
+- **National Runner-up, Middle Coding Category — International Design Championship 2025 (ICT 360)** — *AR/VR waste identification and sorting model*
+- **Top 5 and Honorary Awardee — Industry Academia Conclave, ITBI, NIT Jamshedpur**, trophy and cash prize — *GridSphere*
+- **National Runner-up — SparkX, IIT Bombay Techfest 2025** — *Cyberbullying Detection Concept*
+
+**2024**
+
+- **Runner-up, Best Innovation Category Award — Blixathon, IIT Bombay Techfest 2024** — *Blix Bot*
+
+**Positions**
+
+- **External Collaborator and AI Researcher** — Centre of Excellence in Advanced Manufacturing Technology, **IIT Kharagpur**: a deep-learning machine vision model for automated PCB quality inspection *(concluded)*
+- **Team Lead — International Astronomical Search Collaboration (IASC)**, a NASA citizen-science programme, January 2027 campaign *(upcoming)*
+- **Founder — GridSphere**, smart microgrid, incubated at CIIC, NIT Jamshedpur
+- **Intern — Akshen Electric**, August 2026 to present: EV two-wheeler market research, validation and prototyping roadmap
+
+**Coverage:** The Times of India, News18 Hindi, Amar Ujala, Hindustan, Prabhat Khabar, Moneycontrol, Avenue Mail, Lok Alok News — 19 cited articles, 56 clippings in the [press archive](https://akshatinnovate-png.github.io/PortfolioWeb/archive.html).
+
+</details>
+
+<!-- ACHIEVEMENTS:END -->
 
 <!--
   Every panel in assets/ is generated, never hand-edited:

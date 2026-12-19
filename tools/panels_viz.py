@@ -4,7 +4,7 @@ Series identity never rests on colour here: the language meters are one series
 per row with its own direct label, and the unit chart separates its two series
 by fill (solid vs outline) plus a legend. Every figure traces to the portfolio
 or the LinkedIn profile, and the unit chart sums to the same 10 projects and
-9 recognitions the counters report.
+14 recognitions the counters report.
 """
 
 import math
@@ -22,7 +22,7 @@ def metrics(_root):
     uid = "m"
     h = 176
     tiles = [("10", "PROJECTS", "2024 – 2026"),
-             ("09", "RECOGNITIONS", "awards &amp; grants"),
+             ("14", "RECOGNITIONS", "awards &amp; grants"),
              ("07", "LANGUAGES", "in the core stack"),
              ("03", "ACTIVE ROLES", "held concurrently"),
              ("$9.5K", "GRANT", "Emergent Ventures"),
@@ -107,8 +107,8 @@ def units(_root):
     """One square per thing: solid = project shipped, outline = recognition."""
     uid = "u"
     w, h = 490, 316
-    years = [("2024", 1, 1), ("2025", 4, 4), ("2026", 5, 4)]
-    s, gap = 15, 6
+    years = [("2024", 1, 1), ("2025", 4, 3), ("2026", 5, 10)]
+    s, gap = 11, 4
     pitch = s + gap
     out = []
     for i, (yr, proj, rec) in enumerate(years):
@@ -138,7 +138,7 @@ def units(_root):
 {shell(w, h)}
 {starfield(w, h, 50, 606, avoid=[(20, 70, 450, 200)])}
 {prompt(w, "akshat --per-year", user="akshat")}
-  <text x="28" y="72" font-size="10.5" fill="{INK_FAINT}">one square = one thing · 10 shipped, 9 recognised</text>
+  <text x="28" y="72" font-size="10.5" fill="{INK_FAINT}">one square = one thing · 10 shipped, 14 recognised</text>
 {chr(10).join(out)}
 """
     return svg(w, h, body, base_css(), sw=("u", 14, 0.8))
