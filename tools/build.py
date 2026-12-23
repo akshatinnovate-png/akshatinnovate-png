@@ -5,28 +5,18 @@ ENTITY_RE = re.compile(r"&(?!(?:amp|lt|gt|quot|apos|#[0-9]+|#x[0-9a-fA-F]+);)")
 HERE = pathlib.Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
-import panels_hero, panels_core, panels_viz, panels_text
+import panels_hero, panels_text
 
 PANELS = [
     ("hero.svg",       panels_hero.build),
-    ("metrics.svg",    panels_viz.metrics),
-    ("manifest.svg",   panels_text.manifest),
-    ("boot.svg",       panels_core.boot),
-    ("tree.svg",       panels_core.tree),
-    ("works.svg",      panels_viz.works),
-    ("dossier.svg",    panels_text.dossier),
-    ("meter.svg",      panels_viz.meter),
-    ("units.svg",      panels_viz.units),
-    ("reach.svg",      panels_viz.reach),
-    ("experience.svg", panels_core.experience),
-    ("awards.svg",     panels_core.awards),
-    ("repos.svg",      panels_text.repos),
-    ("contact.svg",    panels_text.contact),
+    ("hero-phone.svg", panels_hero.build_phone),
 ]
 
-CHIPS = ["PORTFOLIO", "LINKEDIN", "EMAIL",
-         "AegisEdge", "CarbonRouteX", "Mercury", "CareGraph",
-         "IndiaScored", "CaseD", "FocusList", "PortfolioWeb"]
+CHIPS = ["PORTFOLIO", "30 SECONDS", "BLOG", "LINKEDIN", "EMAIL"]
+
+def slug(label):
+    return label.lower().replace(" ", "-") + ".svg"
+
 
 def strip(text):
     """Resting state only - what a renderer without animation support shows."""
@@ -58,10 +48,10 @@ def main():
         text = panels_text.chip(label)
         if static:
             text = strip(text)
-        f = cdir / (label.lower() + ".svg")
+        f = cdir / slug(label)
         f.write_text(text)
         total += len(text.encode())
-    print(f"  {'chips/ (' + str(len(CHIPS)) + ')':18s} {sum(len((cdir / (c.lower() + '.svg')).read_text().encode()) for c in CHIPS):>9,d} bytes")
+    print(f"  {'chips/ (' + str(len(CHIPS)) + ')':18s} {sum(len((cdir / slug(c)).read_text().encode()) for c in CHIPS):>9,d} bytes")
     print(f"  {'TOTAL':18s} {total:>9,d} bytes")
 
 main()

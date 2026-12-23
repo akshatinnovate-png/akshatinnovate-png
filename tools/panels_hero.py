@@ -106,10 +106,10 @@ def build(root):
   <g class="type" style="animation-delay:1.3s">{cursor(NX + name_w + 8, NY - 38, 11, 44)}</g>
   <rect class="type" style="animation-delay:1.25s" x="{NX}" y="218"
         width="{name_w:.0f}" height="1.5" fill="{INK}" opacity="0.65"/>
-  <text class="rise" style="animation-delay:1.30s" x="{NX}" y="252" font-size="14"
+  <text class="rise" style="animation-delay:1.30s" x="{NX}" y="252" font-size="17"
         fill="{INK}">DeepTech Founder &#183; AI Researcher</text>
-  <text class="rise" style="animation-delay:1.36s" x="{NX}" y="276" font-size="12.5"
-        fill="{INK_DIM}">CoE in Advanced Manufacturing Technology, IIT Kharagpur</text>
+  <text class="rise" style="animation-delay:1.36s" x="{NX}" y="276" font-size="13.5"
+        fill="{INK_DIM}">Researching a tape that shows an LPG leak without electricity</text>
   <text class="rise" style="animation-delay:1.42s" x="{NX}" y="312" font-size="13"
         fill="{INK}">&#8220;If AI disappeared tomorrow, I&#8217;d still be building.&#8221;</text>
 {chr(10).join(chips)}
@@ -121,3 +121,30 @@ def build(root):
         letter-spacing="2">AS.OS &#183; v0.26</text>
 """
     return svg(W, H, body, css, sw=("h", 15, 2.2))
+
+
+# ---------------------------------------------------------------- phone hero --
+def build_phone(root):
+    """The same portrait and name, stacked, with type that reads at 360px wide."""
+    uid, w, h = "hp", 480, 650
+    px, py, pw, ph = 72, 40, 336, 361
+    size = 56
+    lines = ["AKSHAT", "SARKAR"]
+    name = "\n".join(
+        f'    <text class="type" style="animation-delay:{0.3 + i * 0.25:.2f}s" x="{w / 2}" '
+        f'y="{470 + i * 56}" text-anchor="middle" font-size="{size}" font-weight="bold" '
+        f'letter-spacing="4" fill="{INK}">{s}</text>' for i, s in enumerate(lines))
+    body = f"""{defs(uid)}
+{shell(w, h)}
+{starfield(w, h, 130, 4242, avoid=[(px - 12, py - 12, pw + 24, ph + 24), (40, 420, 400, 200)], max_r=1.6)}
+  <image href="{_img(root)}" x="{px}" y="{py}" width="{pw}" height="{ph}" preserveAspectRatio="xMidYMid slice"/>
+{scanlines(px, py, pw, ph)}
+{corners(px - 10, py - 10, pw + 20, ph + 20, 22, INK, 2.4)}
+  <g filter="url(#{uid}-glow)">
+{name}
+  </g>
+  <text x="{w / 2}" y="570" text-anchor="middle" font-size="21" fill="{INK}">DeepTech Founder</text>
+  <text x="{w / 2}" y="596" text-anchor="middle" font-size="21" fill="{INK}">AI Researcher</text>
+  <text x="{w / 2}" y="628" text-anchor="middle" font-size="19" fill="{INK_DIM}">Class 9, Jamshedpur</text>
+"""
+    return svg(w, h, body, base_css(), sw=(uid, 15, 2.2))
