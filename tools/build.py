@@ -1,57 +1,24 @@
-"""Regenerate every SVG panel in assets/. Run: python3 -I tools/build.py"""
-import pathlib, re, sys
-
-ENTITY_RE = re.compile(r"&(?!(?:amp|lt|gt|quot|apos|#[0-9]+|#x[0-9a-fA-F]+);)")
-HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parent
-sys.path.insert(0, str(HERE))
-import panels_hero, panels_text
-
-PANELS = [
-    ("hero.svg",       panels_hero.build),
-    ("hero-phone.svg", panels_hero.build_phone),
-]
-
-CHIPS = ["PORTFOLIO", "30 SECONDS", "BLOG", "LINKEDIN", "EMAIL"]
-
-def slug(label):
-    return label.lower().replace(" ", "-") + ".svg"
+"""Draws the whole journey into train/. Needs: pip install fonttools brotli
+Run: python3 tools/build.py [name ...]"""
+import pathlib, sys
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import scenes1
+import scenes2
+S = scenes1.SCENES + scenes2.SCENES
+OUT = pathlib.Path(__file__).resolve().parent.parent / "train"
 
 
-def strip(text):
-    """Resting state only - what a renderer without animation support shows."""
-    text = re.sub(r"animation:[^;}]*;", "", text)
-    text = re.sub(r"animation-delay:[^;\"}]*;?", "", text)
-    for tag in ("animate", "animateTransform", "animateMotion"):
-        text = re.sub(rf"<{tag}\b[^>]*/>", "", text)
-    return text
+def draw(i):
+    name, fn = S[i]
+    svg = fn().out()
+    (OUT / f"{name}.svg").write_text(svg, encoding="utf-8")
+    return name, len(svg.encode()) / 1024
 
 
-def main():
-    static = "--static" in sys.argv
-    out = pathlib.Path(sys.argv[sys.argv.index("--out") + 1]) if "--out" in sys.argv else ROOT / "assets"
-    out.mkdir(parents=True, exist_ok=True)
-    total = 0
-    for name, fn in PANELS:
-        text = fn(ROOT)
-        if static:  # resting state only, for layout review
-            text = strip(text)
-        bad = [m.start() for m in ENTITY_RE.finditer(text)]
-        if bad:
-            raise SystemExit(f"{name}: {len(bad)} unescaped '&' at {bad[:5]}")
-        (out / name).write_text(text)
-        n = len(text.encode()); total += n
-        print(f"  {name:18s} {n:>9,d} bytes")
-    cdir = out / "chips"
-    cdir.mkdir(exist_ok=True)
-    for label in CHIPS:
-        text = panels_text.chip(label)
-        if static:
-            text = strip(text)
-        f = cdir / slug(label)
-        f.write_text(text)
-        total += len(text.encode())
-    print(f"  {'chips/ (' + str(len(CHIPS)) + ')':18s} {sum(len((cdir / slug(c)).read_text().encode()) for c in CHIPS):>9,d} bytes")
-    print(f"  {'TOTAL':18s} {total:>9,d} bytes")
-
-main()
+if __name__ == "__main__":
+    from multiprocessing import Pool
+    OUT.mkdir(exist_ok=True)
+    todo = [i for i, (n, _) in enumerate(S) if len(sys.argv) == 1 or any(a in n for a in sys.argv[1:])]
+    with Pool(3) as pool:
+        done = pool.map(draw, todo, chunksize=1)
+    print("\n".join(f"{n:22s}{k:7.1f} KB" for n, k in done), f"\ntotal {sum(k for _, k in done):.0f} KB")
